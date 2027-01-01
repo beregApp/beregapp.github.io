@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Берег: блокировка казино</title>
+<meta name="description" content="Бесплатное приложение для Android, которое закрывает казино и ставки. Без рекламы и регистрации.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--sea:#0b4c5c;--deep:#08323e;--wave:#2e8c99;--foam:#8fd0d3;--sand:#f6e7c8;--red:#b8432a;--ink:#12303a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
+h1,h2,h3,p{margin:0}h1,h2{text-wrap:balance;line-height:1.08;font-weight:700}
+h2{font-size:clamp(28px,4.4vw,42px)}h3{font-size:20px;font-weight:500}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:14px;font-weight:500;text-decoration:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden;min-height:min(760px,100svh);display:flex;flex-direction:column}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:16px;position:relative;z-index:2}
+.hero nav b{font-size:22px;margin-right:auto}.hero nav a{padding:10px 0;text-decoration:none}@media(max-width:520px){.hero nav{gap:0 20px}.hero nav b{width:100%}}
+.say{position:relative;z-index:2;padding-block:clamp(28px,6vh,72px) 330px;max-width:600px}
+.say h1{font-size:clamp(36px,6vw,56px)}
+.say p{margin-top:18px;font-size:19px;color:#dcecee;max-width:30em}
+.say .btn{margin-top:26px;background:#ffd27a;color:var(--deep)}
+.say small{display:block;margin-top:12px;font-size:15px;color:#c3dcdf}
+.hero svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:330px}
+.beam{animation:b 7s ease-in-out infinite alternate}@keyframes b{from{opacity:.12}to{opacity:.26}}
+@media(min-width:900px){.say{padding-bottom:190px;max-width:1120px}.say>*{max-width:560px}.hero svg{height:100%}}
+</style>
+<header class="hero">
+<svg id="scene" viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<path class="beam" d="M905 262 L-200 60 V400Z M905 262 L1400 150 V350Z" fill="#fff4d6"/>
+<path d="M0 560 C220 520 420 540 640 566 S1000 600 1200 556 V760 H0Z" fill="#1f6f7d"/>
+<path d="M700 640 C760 560 830 540 900 540 S1060 570 1130 650 V700 H700Z" fill="#08323e"/>
+<path d="M872 300 H938 L962 570 H848Z" fill="#fff"/><path d="M905 300 H938 L962 570 H905Z" fill="#dfe9ea"/>
+<path d="M866 372 H944 L951 446 H859Z" fill="#e4674a"/><path d="M905 372 H944 L951 446 H905Z" fill="#c9533a"/>
+<rect x="897" y="490" width="17" height="30" rx="8" fill="#0b4c5c"/>
+<rect x="878" y="236" width="54" height="52" rx="6" fill="#ffd27a"/><rect x="858" y="286" width="94" height="17" rx="8" fill="#f6e7c8"/>
+<path d="M866 238 L905 196 L944 238Z" fill="#e4674a"/><path d="M905 196 L944 238 H905Z" fill="#c9533a"/>
+<path d="M0 630 C200 590 420 606 640 636 S1010 672 1200 622 V760 H0Z" fill="#2e8c99"/>
+<path d="M0 692 C240 656 440 672 660 696 S1020 724 1200 684 V760 H0Z" fill="#8fd0d3"/>
+<path d="M0 760 V744 C260 708 760 712 1200 740 V760Z" fill="#f6e7c8"/>
+</svg>
+<nav class="in" style="width:100%"><b>Берег</b><a href="#how">Как работает</a><a href="#family">Близким</a><a href="#help">Помощь</a></nav>
+<div class="in say" style="width:100%">
+<h1>Закрой казино, пока голова ясная</h1>
+<p>Берег закрывает сайты казино и ставок на телефоне и держит твоё решение, когда снова тянет играть.</p>
+<a class="btn" href="#soon">Когда выйдет приложение</a>
+<small>Android. Бесплатно, без рекламы и регистрации</small>
+</div>
+</header>
+
+<style>
+.how{padding-block:clamp(44px,7vw,88px)}
+.how ol{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:30px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.how li p{margin-top:6px}
+.how li b{display:block;font-size:40px;line-height:1;color:var(--red);margin-bottom:10px;font-weight:700}
+</style>
+<section class="how" id="how"><div class="in">
+<h2>Решение принимаешь ты. Берег помогает его удержать</h2>
+<ol>
+<li><b>1 день – навсегда</b><h3>Выбираешь срок</h3><p>Продлить его можно сразу. Сократить под влиянием момента нельзя.</p></li>
+<li><b>72 часа</b><h3>Пауза перед отменой</h3><p>Если передумаешь, придётся подождать. Не подтвердишь отмену, и защита останется.</p></li>
+<li><b>15 минут</b><h3>Переждать тягу</h3><p>Таймер, простые дела на это время и письмо, которое ты написал себе сам.</p></li>
+</ol>
+</div></section>
+
+<style>
+.priv{background:var(--deep);color:#fff;padding-block:clamp(44px,7vw,80px)}
+.priv .in{display:grid;gap:26px 60px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.priv ul{margin:0;padding:0;list-style:none}.priv li{padding:13px 0;border-bottom:1px solid #2b5764}.priv li:last-child{border:0}
+.priv p{margin-top:16px;color:#cfe2e5}
+</style>
+<section class="priv"><div class="in">
+<div><h2>Без лишних глаз и лишних данных</h2><p>На телефоне приложение называется просто Bereg, а в уведомлениях нет слов «казино» и «ставки».</p><p><a href="privacy.html">Политика конфиденциальности</a></p></div>
+<ul><li>Нет аккаунтов и регистрации</li><li>Нет рекламы, покупок и аналитики</li><li>История сайтов не записывается</li><li>Письмо себе хранится только на телефоне</li><li>Код выложим открыто, чтобы его мог проверить любой</li></ul>
+</div></section>
+
+<style>
+.fam{background:#fff;padding-block:clamp(44px,7vw,88px)}
+.fam .two{margin-top:30px;display:grid;gap:30px 60px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.fam ul{padding-left:20px;margin:10px 0 0}.fam li{margin-bottom:9px}
+</style>
+<section class="fam" id="family"><div class="in">
+<h2>Если играет близкий человек</h2>
+<div class="two">
+<div><h3>Что помогает</h3><ul><li>Говорить спокойно и не в день проигрыша: «Я вижу, что тебе тяжело, и хочу помочь».</li><li>Предложить поставить блокировку вместе. Тайком лучше не надо: пропадёт доверие.</li><li>Договориться, кто и как помогает с деньгами.</li><li>Найти специалиста и пойти вместе.</li></ul></div>
+<div><h3>Чего лучше не делать</h3><ul><li>Закрывать долги, ничего не меняя. Часто это даёт деньги на новую игру.</li><li>Стыдить и требовать «просто взять себя в руки». Зависимость бьёт как раз по самоконтролю.</li><li>Оставаться с этим в одиночку. Тебе тоже нужна поддержка.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.help{background:var(--red);color:#fff;padding-block:clamp(44px,7vw,80px)}
+.help .nums{margin-top:28px;display:grid;gap:26px 50px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.help .nums a{display:block;font-size:52px;font-weight:700;line-height:1.1;text-decoration:none}
+.help .nums .site{font-size:24px;line-height:1.25;text-decoration:underline;padding-block:14px;overflow-wrap:anywhere}
+</style>
+<section class="help" id="help"><div class="in">
+<h2>Поговорить с&nbsp;<span style="white-space:nowrap">кем-то</span> прямо сейчас</h2>
+<div class="nums">
+<div><a href="tel:103">103</a><p>Скорая. Звони, если жить не хочется или ты можешь себе навредить. Не оставайся один.</p></div>
+<div><a href="tel:1003">1003</a><p>Горячая линия Минздрава Узбекистана, круглосуточно.</p></div>
+<div><a class="site" href="https://www.gamblersanonymous.org/">gamblersanonymous.org</a><p>Анонимные игроки: группы людей, которые бросили играть. Сайт на английском.</p></div>
+</div></div></section>
+
+<style>
+.faq{padding-block:clamp(44px,7vw,88px)}
+.faq details{border-bottom:1px solid #cdbb93}.faq summary{cursor:pointer;padding:18px 0;font-size:19px;font-weight:500;min-height:44px}
+.faq details p{padding-bottom:20px;max-width:44em}.faq .list{margin-top:18px}
+</style>
+<section class="faq"><div class="in">
+<h2>Честные ответы</h2>
+<div class="list">
+<details open><summary>Он закроет вообще все казино?</summary><p>Нет, этого не может никто. Берег знает сотни тысяч адресов и узнаёт многие новые зеркала, но совсем новый сайт может открыться. Тогда его можно закрыть вручную.</p></details>
+<details><summary>Это лечит зависимость?</summary><p>Нет. Берег даёт время остановиться. Если играть тянет постоянно, приложение лучше сочетать с помощью близких и специалиста.</p></details>
+<details><summary>Его можно обойти?</summary><p>Да: удалить приложение, отключить VPN или взять другой телефон. Берег предупредит, если защита отключилась. Его задача в том, чтобы между импульсом и ставкой прошло время.</p></details>
+<details><summary>Зачем ему VPN?</summary><p>Так приложение проверяет адреса сайтов прямо на телефоне. Трафик через чужой сервер не проходит. Одновременно с другим VPN Берег работать не может.</p></details>
+<details><summary>Будет версия для iPhone?</summary><p>Пока только Android. До iPhone дойдём позже.</p></details>
+</div></div></section>
+
+<style>
+.soon{background:var(--sea);color:#fff;padding-block:clamp(44px,7vw,80px)}
+.soon p{margin-top:14px;max-width:40em;color:#dcecee}.soon .btn{background:#ffd27a;color:var(--deep);margin-top:24px;max-width:100%;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#cfe2e5;padding-block:26px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{padding:8px 0}footer span{padding:8px 0;margin-right:auto}
+</style>
+<section class="soon" id="soon"><div class="in">
+<h2>Скоро в Google Play. Сейчас ищем тех, кто проверит</h2>
+<p>Нужны люди с Android, готовые 14 дней пользоваться приложением и честно рассказать, что мешало. Открывать казино для проверки не нужно. Напиши нам слово «тест».</p>
+<a class="btn" href="mailto:bereg.app.help@gmail.com?subject=%D0%A2%D0%B5%D1%81%D1%82">bereg.app.help@gmail.com</a>
+</div></section>
+<footer><div class="in"><span>Берег, 2027</span><a href="privacy.html">Конфиденциальность</a><a href="mailto:bereg.app.help@gmail.com">bereg.app.help@gmail.com</a></div></footer>
+</body>
+</html>
