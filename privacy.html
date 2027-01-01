@@ -49,7 +49,7 @@ footer{padding:0 20px 48px;color:var(--soft)}
 <p>Эти данные лежат в закрытой памяти приложения и не попадают в резервную копию Google.</p>
 <h3>VPN и адреса сайтов</h3>
 <p>Приложение использует VPN Android, чтобы проверять адреса сайтов. Проверка идёт внутри телефона: весь твой трафик через чужой сервер не проходит. Адреса сайтов мы не записываем.</p>
-<p>Если адрес разрешён, запрос, как и без приложения, уходит DNS-серверу твоей сети. Если он не отвечает, запрос отправляется публичным DNS-серверам Quad9 (9.9.9.9) или Google (8.8.8.8).</p>
+<p>Если адрес разрешён, запрос уходит DNS-серверу твоей сети обычным, незашифрованным способом, даже если раньше телефон такие запросы шифровал. Если он не отвечает, запрос отправляется публичным DNS-серверам Quad9 (9.9.9.9) или Google (8.8.8.8).</p>
 <h3>Проверка страниц (по желанию)</h3>
 <p>Она включается только после твоего согласия и работает через специальные возможности Android. Пока идёт блокировка, приложение читает адрес и текст страницы, открытой в браузере, чтобы найти признаки казино и закрыть такую страницу. Telegram читается, только если ты включил это отдельно.</p>
 <p>Текст проверяется внутри телефона, не сохраняется и никому не передаётся. Содержимое полей ввода и пароли приложение не использует. Выключить проверку можно в любой момент в настройках телефона.</p>
@@ -87,7 +87,7 @@ footer{padding:0 20px 48px;color:var(--soft)}
 <p>Bu maʼlumotlar ilovaning yopiq xotirasida turadi va Google zaxira nusxasiga tushmaydi.</p>
 <h3>VPN va sayt manzillari</h3>
 <p>Ilova sayt manzillarini tekshirish uchun Android VPN imkoniyatidan foydalanadi. Tekshiruv telefon ichida boʻladi: butun trafigingiz begona serverdan oʻtmaydi. Sayt manzillarini yozib bormaymiz.</p>
-<p>Manzilga ruxsat berilgan boʻlsa, soʻrov ilovasiz holatdagidek tarmogʻingizning DNS serveriga yuboriladi. U javob bermasa, soʻrov Quad9 (9.9.9.9) yoki Google (8.8.8.8) ochiq DNS serverlariga yuboriladi.</p>
+<p>Manzilga ruxsat berilgan boʻlsa, soʻrov tarmogʻingizning DNS serveriga oddiy, shifrlanmagan holda yuboriladi, telefon ilgari bunday soʻrovlarni shifrlagan boʻlsa ham. U javob bermasa, soʻrov Quad9 (9.9.9.9) yoki Google (8.8.8.8) ochiq DNS serverlariga yuboriladi.</p>
 <h3>Sahifalarni tekshirish (ixtiyoriy)</h3>
 <p>U faqat roziligingizdan keyin yoqiladi va Android maxsus imkoniyatlari orqali ishlaydi. Blok davom etayotganda ilova brauzerda ochiq sahifaning manzili va matnini oʻqiydi, kazino belgilarini topsa, sahifani yopadi. Telegram faqat alohida yoqsangiz oʻqiladi.</p>
 <p>Matn telefon ichida tekshiriladi, saqlanmaydi va hech kimga berilmaydi. Kiritish maydonlari va parollardan ilova foydalanmaydi. Tekshiruvni telefon sozlamalarida istalgan payt oʻchirish mumkin.</p>
@@ -125,7 +125,7 @@ footer{padding:0 20px 48px;color:var(--soft)}
 <p>This data is kept in the app’s private storage and is excluded from Google backup.</p>
 <h3>VPN and website addresses</h3>
 <p>The app uses Android’s VpnService to check website addresses. The check runs on the device: your traffic is not routed through a remote VPN server. We do not log the addresses.</p>
-<p>When an address is allowed, the request goes to your network’s DNS server, as it would without the app. If that server does not answer, the request goes to the public DNS servers of Quad9 (9.9.9.9) or Google (8.8.8.8).</p>
+<p>When an address is allowed, the request goes to your network’s DNS server in plain, unencrypted form, even if your phone encrypted such requests before. If that server does not answer, the request goes to the public DNS servers of Quad9 (9.9.9.9) or Google (8.8.8.8).</p>
 <h3>Page check (optional)</h3>
 <p>It is turned on only after you agree, and it uses the Android AccessibilityService API. While a block is active, the app reads the address and text of the page open in your browser to recognise and close gambling pages. Telegram is read only if you turn that on separately.</p>
 <p>The text is checked on the device, is not stored and is not shared with anyone. The app does not use the contents of input fields or passwords. You can turn the check off at any time in the phone’s settings.</p>
